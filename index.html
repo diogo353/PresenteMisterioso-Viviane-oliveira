@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presente Misterioso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="coracoes"></div>
+
+    <div class="container">
+        <h1>🎁 Presente Misterioso 🎁</h1>
+        <p id="mensagem">Clique no presente para abrir!</p>
+
+        <!-- Caixa como emoji -->
+        <div id="caixa" class="caixa">🎁</div>
+        <img id="foto" src="" alt="Foto surpresa">
+
+        <div class="botoes">
+            <button id="fechar">Fechar Presente</button>
+        </div>
+    </div>
+
+    <!-- Modal para ampliar imagem -->
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
